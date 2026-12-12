@@ -10,7 +10,7 @@
      1. Зайди на https://web3forms.com, введи свою почту, нажми Create Access Key.
      2. Ключ придёт на почту. Вставь его вместо текста ниже.
      После этого каждое желание будет приходить письмом на эту почту. */
-  var ACCESS_KEY = "ВСТАВЬ_СЮДА_КЛЮЧ_WEB3FORMS";
+  var ACCESS_KEY = "daf217b9-80f8-49e4-9b49-6a5f639f6046";
   var SUBJECT = "Новогоднее желание";
 
   function showDone(saved, name, wish) {
