@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Новогоднее желание</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Nunito:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <div class="aurora"></div>
+    <header class="garland" aria-hidden="true">
+      <svg viewBox="0 0 1000 64" preserveAspectRatio="none">
+        <path
+          d="M0 6 Q125 60 250 10 T500 10 T750 10 T1000 8"
+          fill="none"
+          stroke="#2c3a7a"
+          stroke-width="2.5"
+        />
+        <g id="bulbs"></g>
+      </svg>
+    </header>
+
+    <main>
+      <section class="hero">
+        <small>Новый год уже близко</small>
+        <h1>Загадай новогоднее желание</h1>
+        <p>
+          Напиши, что хочешь получить или о чём мечтаешь. Желание дойдёт до
+          адресата.
+        </p>
+        <div class="count" aria-label="До Нового года" id="count">
+          <span><b id="cd">0</b><em>дней</em></span
+          ><span><b id="ch">0</b><em>часов</em></span
+          ><span><b id="cm">0</b><em>минут</em></span>
+        </div>
+      </section>
+
+      <form class="card" id="form" novalidate>
+        <div id="formBody">
+          <h2>Напиши, что бы ты хотела</h2>
+          <p class="hint">
+            Можно про подарок, а можно про любую мечту на этот год. Что
+            напишешь, то и получу.
+          </p>
+          <label for="name" class="hint" style="display: block; margin: 0 0 6px"
+            >Как тебя зовут?</label
+          >
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Например, Маша"
+            autocomplete="given-name"
+            maxlength="40"
+          />
+          <label
+            for="wish"
+            class="hint"
+            style="display: block; margin: 16px 0 6px"
+            >Что хочешь получить или что хотела давно?</label
+          >
+          <textarea
+            id="wish"
+            placeholder="Хочу, чтобы…"
+            maxlength="1500"
+            style="min-height: 170px"
+          ></textarea>
+          <p class="err" id="err" role="alert"></p>
+          <div class="nav" style="justify-content: flex-end">
+            <button type="submit" class="go" id="send">
+              Отправить желание
+            </button>
+          </div>
+        </div>
+        <div id="done" style="display: none; text-align: center">
+          <h2>Желание улетело к Деду Морозу</h2>
+          <p class="hint" id="doneText">Спасибо! Теперь остаётся ждать чуда.</p>
+          <div
+            class="letter"
+            id="letter"
+            style="text-align: left; display: none"
+          ></div>
+          <div class="done-actions" style="justify-content: center">
+            <button type="button" class="go" id="copy" style="display: none">
+              Скопировать текст
+            </button>
+            <button type="button" class="back" id="again">
+              Написать ещё одно
+            </button>
+          </div>
+          <div class="ok" id="ok" role="status"></div>
+        </div>
+      </form>
+    </main>
+    <footer>С Новым годом! Пусть сбудется всё загаданное.</footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

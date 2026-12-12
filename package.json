@@ -1,0 +1,24 @@
+{
+  "name": "new_year_present",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write docs",
+    "lint": "eslint docs && htmlhint docs/index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "htmlhint": "^1.9.2",
+    "prettier": "^3.10.2"
+  }
+}
